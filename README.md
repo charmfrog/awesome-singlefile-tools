@@ -53,6 +53,8 @@ An ultra-lightweight, zero-dependency, single-file HTML personal wiki & knowledg
 
 ## 🛠️ Utilities & Productivity
 
+- **[ScopeForge Pro Offline](https://scopeforge.app/download/)** - MIT-licensed single-file local-first HTML studio for freelancers and agencies, bundling 150 scope templates, 20 offline financial and contract calculators, 152 currencies, client portals, and localStorage tax tracking in one standalone `.html` file.
+
 - *(Single-file Kanban boards)*
 - *(Local Pomodoro timers & Habit trackers)*
 - *(Offline calculators & decision matrix engines)*
