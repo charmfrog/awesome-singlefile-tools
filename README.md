@@ -53,6 +53,7 @@ An ultra-lightweight, zero-dependency, single-file HTML personal wiki & knowledg
 
 ## 🛠️ Utilities & Productivity
 
+- **[Amount Column Check](https://github.com/jgilles97-ctrl/amount-column-check)** - Flags ambiguous decimal marks and credit signs in a pasted column of amounts and totals the checked rows.
 - *(Single-file Kanban boards)*
 - *(Local Pomodoro timers & Habit trackers)*
 - *(Offline calculators & decision matrix engines)*
