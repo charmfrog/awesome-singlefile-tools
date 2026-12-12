@@ -69,6 +69,7 @@ An ultra-lightweight, zero-dependency, single-file HTML personal wiki & knowledg
 ## 💻 Developer Tools & API Clients
 
 - **[Crystal Dock](https://crystal-world-project.github.io/crystal-world/crystal-dock.html)** - An ultra-lightweight single-file modular meta-platform using iframe sandboxing and `postMessage` protocol to connect isolated web tools without build steps.
+- **[RouteDiff](https://gal111111.github.io/mermaid-route-diff/)** - Compare two Mermaid flowcharts offline and trace the shortest route around a required step.
 - *(In-browser RegEx testers & HTML sandboxes)*
 - *(Single-file REST API clients & GitHub API GUI managers)*
 - *(JSON formatters & offline base64 / token encoders)*
