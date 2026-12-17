@@ -53,6 +53,7 @@ An ultra-lightweight, zero-dependency, single-file HTML personal wiki & knowledg
 
 ## 🛠️ Utilities & Productivity
 
+- **[SheetForge Lite](https://stunning-pixie-69caa5.netlify.app/tools/sheetforge-demo.html)** - MIT-licensed, zero-dependency, single-file HTML RFC-4180 CSV/TSV cleaner, deduplicator, and pivot bar-chart tool with EN/中文 UI toggle and UTF-8 BOM CSV export — zero telemetry, runs 100% offline.
 - *(Single-file Kanban boards)*
 - *(Local Pomodoro timers & Habit trackers)*
 - *(Offline calculators & decision matrix engines)*
