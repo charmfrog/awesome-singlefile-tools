@@ -56,6 +56,7 @@ TiddlyWiki에서 영감을 받은 초경량, 무의존성, 단일 파일 HTML �
 
 ## 🛠️ 유틸리티 & 생산성 (Utilities & Productivity)
 
+- **[DatumGuard DXF Unit Checker](https://datumguard-tjwnsdhfz.vercel.app/dxf-units.html)** - 텍스트 DXF 도면에 지정된 단위를 읽고 입력한 길이를 미터법과 인치·피트 사이에서 오프라인으로 환산합니다.
 - *(단일 파일 칸반 보드)*
 - *(로컬 뽀모도로 타이머 & 습관 트래커)*
 - *(오프라인 계산기 & 의사결정 매트릭스 엔진)*
