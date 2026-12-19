@@ -53,6 +53,7 @@ An ultra-lightweight, zero-dependency, single-file HTML personal wiki & knowledg
 
 ## 🛠️ Utilities & Productivity
 
+- **[DatumGuard DXF Unit Checker](https://datumguard-tjwnsdhfz.vercel.app/dxf-units.html)** - Read a text DXF drawing’s declared units and convert a length between metric and imperial units offline.
 - *(Single-file Kanban boards)*
 - *(Local Pomodoro timers & Habit trackers)*
 - *(Offline calculators & decision matrix engines)*
