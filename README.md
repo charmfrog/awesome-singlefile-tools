@@ -53,6 +53,7 @@ An ultra-lightweight, zero-dependency, single-file HTML personal wiki & knowledg
 
 ## 🛠️ Utilities & Productivity
 
+- **[Quote Check](https://shizhen-yi.github.io/shizhen-yi/offline/quote-check.html)** - Check a required sentence against an edited draft, preview a missing word in context, and insert or undo it offline.
 - *(Single-file Kanban boards)*
 - *(Local Pomodoro timers & Habit trackers)*
 - *(Offline calculators & decision matrix engines)*
