@@ -55,6 +55,7 @@ An ultra-lightweight, zero-dependency, single-file HTML personal wiki & knowledg
 
 - *(Single-file Kanban boards)*
 - *(Local Pomodoro timers & Habit trackers)*
+- **[B2B sponsorship budget calculator](https://timkeeeeeen.github.io/b2b-creator-shortlist/budget.html)** - Compare newsletter, podcast and YouTube placement costs against a budget using three sets of published asking prices stored in the HTML file.
 - *(Offline calculators & decision matrix engines)*
 
 ---
