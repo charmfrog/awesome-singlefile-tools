@@ -63,6 +63,7 @@ An ultra-lightweight, zero-dependency, single-file HTML personal wiki & knowledg
 
 - **[Bento Slides](https://bento.page/)** - An open-source, local-first presentation tool packed into a single HTML file containing the deck, editor, presenter mode, and interactive charts.
 - **[Nano Blake](https://crystal-world-project.github.io/crystal-world/nano-blake.html)** - A single-file HTML slideshow & video memo engine featuring smooth Ken Burns animation effects and Web Speech API audio integration.
+- **[WebGPU storm clouds](https://anriku-ventures.github.io/webgpu-storm-clouds/clouds.html)** - Pause a WebGPU storm during a lightning flash and read, copy or save the WGSL shaders offline.
 - *(Single-file SVG/Canvas drawing canvases & image editors)*
 ---
 
