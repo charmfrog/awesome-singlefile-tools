@@ -56,6 +56,7 @@ TiddlyWiki에서 영감을 받은 초경량, 무의존성, 단일 파일 HTML �
 
 ## 🛠️ 유틸리티 & 생산성 (Utilities & Productivity)
 
+- **[2027 저축·복리·목표·비상금 계산기](https://pixelnotestudio.github.io/seller-delivery-calculators/savings-calculator/)** - 목표 금액까지 걸리는 기간, 단리·복리 이자와 세금, 인플레이션 반영 실질가치, 비상금 3~12개월 부족분, 연도별 차트를 계산하는 한국어/English 단일 파일 오프라인 저축 계산기 (MIT 소스: [seller-delivery-calculators](https://github.com/pixelnotestudio/seller-delivery-calculators)).
 - *(단일 파일 칸반 보드)*
 - *(로컬 뽀모도로 타이머 & 습관 트래커)*
 - *(오프라인 계산기 & 의사결정 매트릭스 엔진)*
