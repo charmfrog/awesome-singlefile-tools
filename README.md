@@ -53,6 +53,7 @@ An ultra-lightweight, zero-dependency, single-file HTML personal wiki & knowledg
 
 ## 🛠️ Utilities & Productivity
 
+- **[2027 Savings & Compound Goal Calculator](https://pixelnotestudio.github.io/seller-delivery-calculators/savings-calculator/)** - Single-file offline savings calculator (Korean/English) for months to a savings target, simple vs. compound interest with Korean interest tax, inflation-adjusted value, emergency fund gap (3–12 months) and a year-by-year chart (MIT source: [seller-delivery-calculators](https://github.com/pixelnotestudio/seller-delivery-calculators)).
 - *(Single-file Kanban boards)*
 - *(Local Pomodoro timers & Habit trackers)*
 - *(Offline calculators & decision matrix engines)*
