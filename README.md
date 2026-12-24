@@ -56,6 +56,7 @@ An ultra-lightweight, zero-dependency, single-file HTML personal wiki & knowledg
 - *(Single-file Kanban boards)*
 - *(Local Pomodoro timers & Habit trackers)*
 - *(Offline calculators & decision matrix engines)*
+- **[River Atlas](https://github.com/ThamaraiselvanS2005/river-atlas/blob/main/index.html)** - Compare river measurements by shared month or exact sampling date using built-in data or a local CSV in one offline HTML file.
 
 ---
 
