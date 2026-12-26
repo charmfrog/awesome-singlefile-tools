@@ -53,6 +53,7 @@ An ultra-lightweight, zero-dependency, single-file HTML personal wiki & knowledg
 
 ## 🛠️ Utilities & Productivity
 
+- **[Odoo Backup ZIP Checker](https://exportferry.com/odoo-vendor-bill-pdfs/odoo-backup-zip-checker)** - Checks a local Odoo backup ZIP for `dump.sql` and matching `filestore/` paths before a migration.
 - *(Single-file Kanban boards)*
 - *(Local Pomodoro timers & Habit trackers)*
 - *(Offline calculators & decision matrix engines)*
