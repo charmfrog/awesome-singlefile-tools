@@ -53,6 +53,7 @@ An ultra-lightweight, zero-dependency, single-file HTML personal wiki & knowledg
 
 ## 🛠️ Utilities & Productivity
 
+- **[Checklist Changes](https://octer-ai.github.io/skydive_worker/changes/Checklist-en.html)** - Compare two task lists offline by ID, ignore reordered rows, and export just the changed entries as plain text.
 - *(Single-file Kanban boards)*
 - *(Local Pomodoro timers & Habit trackers)*
 - *(Offline calculators & decision matrix engines)*
