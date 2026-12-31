@@ -69,6 +69,7 @@ An ultra-lightweight, zero-dependency, single-file HTML personal wiki & knowledg
 ## 💻 Developer Tools & API Clients
 
 - **[Crystal Dock](https://crystal-world-project.github.io/crystal-world/crystal-dock.html)** - An ultra-lightweight single-file modular meta-platform using iframe sandboxing and `postMessage` protocol to connect isolated web tools without build steps.
+- **[SpliceProbe](https://github.com/libi-dev/spliceprobe)** - Compares two ffprobe JSON reports offline to show missing audio, reordered streams and differences in video and audio settings.
 - *(In-browser RegEx testers & HTML sandboxes)*
 - *(Single-file REST API clients & GitHub API GUI managers)*
 - *(JSON formatters & offline base64 / token encoders)*
